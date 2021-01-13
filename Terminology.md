@@ -1,0 +1,12 @@
+- `User`
+	- Can be either
+		- `Host`
+		- `Contestant`
+- `Board`
+	- `Board` consists of multiple `Topic`s 
+	- A `Topic` consists of multiple `Answer`s
+- `Host` chooses a `Board` to start a `Game` that multiple `Contestant`s can play
+- During a `Game`, a `Contestant` picks an `Answer`
+	- all `Contestant`s can buzz in once it is presented
+	- if a `Contestant` buzzes in and gives an incorrect `Response`, then the other `Contestant`s get a chance to buzz in again
+	- A correct `Response` rewards the `Contestant` with points
